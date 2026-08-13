@@ -1,0 +1,9 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: angular-app-v1
+  description: Aplicación Angular generada desde el golden path base (agnóstica, sin lógica de negocio)
+spec:
+  type: website
+  lifecycle: experimental
+  owner: platform-engineering
